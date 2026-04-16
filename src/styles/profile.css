@@ -1,0 +1,210 @@
+.profile-modal {
+    background: white;
+    width: 450px;
+    border-radius: 24px;
+    padding: 40px;
+    position: relative;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+.profile-avatar-large {
+    width: 150px;
+    height: 150px;
+    margin-bottom: 20px;
+}
+
+.profile-name {
+    font-size: 24px;
+    font-weight: 700;
+    margin: 0;
+}
+
+.profile-role {
+    color: #666;
+    margin: 5px 0 30px 0;
+    font-size: 16px;
+}
+
+.profile-details-grid {
+    text-align: left;
+    margin-bottom: 30px;
+}
+
+.detail-row {
+    display: flex;
+    justify-content: space-between;
+    padding: 12px 0;
+}
+
+.detail-label {
+    color: #888;
+    font-size: 14px;
+}
+
+.detail-value {
+    font-weight: 600;
+    color: #1a1a1a;
+}
+
+.edit-details-btn {
+    width: 100%;
+    background: #1a1a1a;
+    color: white;
+    border: none;
+    padding: 14px;
+    border-radius: 50px;
+    font-weight: 600;
+    cursor: pointer;
+    margin-bottom: 12px;
+    transition: opacity 0.2s;
+}
+
+.edit-details-btn:hover {
+    opacity: 0.9;
+}
+
+.logout-btn {
+    width: 100%;
+    background: transparent;
+    color: #b02a37;
+    border: 1px solid #b02a37;
+    padding: 12px;
+    border-radius: 50px;
+    font-weight: 600;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    transition: all 0.2s;
+}
+
+.logout-btn:hover {
+    background: #fcebed;
+}
+
+.login-btn {
+    border: 1px solid #1a1a1a;
+    background: #1a1a1a;
+    color: white;
+    padding: 10px 18px;
+    border-radius: 30px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.login-modal {
+    background: white;
+    width: 420px;
+    border-radius: 24px;
+    padding: 32px;
+    position: relative;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+    text-align: left;
+}
+
+.login-header h2 {
+    margin: 0;
+    font-size: 26px;
+    font-weight: 700;
+}
+
+.login-header p {
+    margin: 8px 0 22px;
+    color: #666;
+}
+
+.login-form {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.profile-label {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    font-size: 14px;
+    color: #444;
+}
+
+.profile-label input {
+    width: 100%;
+    padding: 12px 14px;
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    background: #fafafa;
+    font-size: 14px;
+    outline: none;
+}
+
+.profile-action-row {
+    display: grid;
+    gap: 12px;
+    margin-bottom: 16px;
+}
+
+.save-details-btn,
+.cancel-details-btn,
+.edit-details-btn {
+    width: 100%;
+    background: #1a1a1a;
+    color: white;
+    border: none;
+    padding: 14px;
+    border-radius: 50px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: opacity 0.2s;
+}
+
+.cancel-details-btn {
+    background: #f4f4f4;
+    color: #333;
+}
+
+.cancel-details-btn:hover,
+.save-details-btn:hover,
+.edit-details-btn:hover,
+.login-btn:hover {
+    opacity: 0.95;
+}
+
+.login-actions {
+    display: grid;
+    gap: 12px;
+}
+
+.login-error {
+    color: #b02a37;
+    font-size: 13px;
+    margin: -8px 0 0;
+}
+
+.confirm-modal {
+    background: white;
+    width: min(420px, calc(100vw - 48px));
+    border-radius: 24px;
+    padding: 28px;
+    position: relative;
+    box-shadow: 0 18px 45px rgba(0, 0, 0, 0.16);
+    text-align: left;
+}
+
+.confirm-modal h3 {
+    margin: 0 0 10px;
+    font-size: 22px;
+}
+
+.confirm-modal p {
+    color: #555;
+    line-height: 1.6;
+    margin-bottom: 24px;
+}
+
+.confirm-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 12px;
+}

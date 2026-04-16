@@ -1,0 +1,87 @@
+.main-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 40px;
+    background-color: #fff;
+    border-bottom: 1px solid #eee;
+    height: 75px;
+    width: 100vw;
+    box-sizing: border-box;
+    position: fixed;
+    top: 0;
+    left: 0;
+}
+
+/* Brand Section */
+.header-brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    background-color: transparent;
+}
+
+.logo {
+    height: 32px;
+    width: auto;
+}
+
+.brand-name {
+    font-weight: 700;
+    font-size: 1.2rem;
+    color: #191919;
+    background-color: transparent;
+}
+
+/* Navigation Pill */
+.header-nav {
+    display: flex;
+    background-color: #f1f1f1;
+    padding: 4px;
+    border-radius: 50px;
+    gap: 4px;
+}
+
+.nav-item {
+    text-decoration: none;
+    color: #555;
+    padding: 8px 24px;
+    border-radius: 50px;
+    font-size: 1rem;
+    font-weight: 600;
+    transition: all 0.2s ease;
+}
+
+.nav-item.active {
+    background-color: #191919;
+    color: #fff;
+}
+
+.nav-item:hover:not(.active) {
+    background-color: #e5e5e5;
+    color: #C70021;
+}
+
+/* Utilities Section */
+.header-utils {
+    display: flex;
+    gap: 15px;
+    background-color: transparent;
+}
+
+.icon-btn {
+    background: none;
+    border: none;
+    cursor: pointer;
+    color: #333;
+    padding: 5px;
+    display: flex;
+    align-items: center;
+    transition: color 0.2s;
+    background-color: transparent;
+    position: relative;
+}
+
+.icon-btn:hover {
+    color: #C70021;
+}
